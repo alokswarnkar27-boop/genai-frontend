@@ -5,7 +5,7 @@ const applications = [
   {
     name: "Customer Support Agent",
     description: "AI powered customer service chatbot",
-    url: "https://genai-backend.azurewebsites.net/chatbot"
+    url: "https://www.google.com/"
   },
   {
     name: "Sales Forecasting Tool",
